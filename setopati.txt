@@ -1,0 +1,62 @@
+[
+    {
+        "title": "More",
+        "content": "An application has been filed at the Kaski District Court to withdraw the money laundering and organized crime case filed by the District Attorney's Office against Rashtriya Swatantra Party (RSP) President Rabi Lamichhane.\nAccording to Information Officer at the Kaski District Court Ram Bahadur Kisan, the application for amendment of the charges submitted by the District Attorney's Office was registered on Monday. Kisan stated that the court has not yet made any decision regarding the applicatio...",
+        "url": "https://en.setopati.com/political/165874",
+        "scraped_at": "2026-01-29T21:20:29.562183"
+    },
+    {
+        "title": "More",
+        "content": "CPN-UML candidate from Siraha-4 Dharmanath Prasad Sah was still in Nepali Communist Party (NCP) until January 19.\nSah claimed candidacy from NCP but did not get the ticket. NCP made Ajay Shankar Nayak the candidate. After that, he returned to UML which made him the candidate.\nSah\u2014who was candidate from CPN (Unified Socialist) formed after splitting from UML on behalf of the then-ruling coalition in 2022\u2014was defeated by Janata Samajwadi Party (JSP) candidate Birendra Mahato. Mahato had won due to...",
+        "url": "https://en.setopati.com/political/165872",
+        "scraped_at": "2026-01-29T21:20:30.001314"
+    },
+    {
+        "title": "More",
+        "content": "Nepali Congress (NC) Vice President Bishwa Prakash Sharma has stated that the party is ready to send the prime ministerial candidate to Tundikhel for discussion.\nSpeaking at a program in Mid Baneshwor on Thursday, Sharma said that the party is ready to send the proposed prime ministerial candidate Gagan Thapa to Tundikhel noting that Thapa possesses experience, enthusiasm, and maturity.\n\"If any individual is to be viewed not just as a prime minister, but even as a ward chair, one needs to look a...",
+        "url": "https://en.setopati.com/political/165871",
+        "scraped_at": "2026-01-29T21:20:30.443778"
+    },
+    {
+        "title": "More",
+        "content": "Tokha in northern Kathmandu has been a shelter for the then CPN-ML (now UML) since the 1970s. Following the Piskar incident in 1983, Amrit Bohara and Asta Laxmi Shakya lived here underground and dedicated themselves wholeheartedly to building the organization.\nTo avoid the eyes of the then administration, leftists established the Nhuja Library in Tokha. In Newari, this means \"New Ray.\" This \"New Ray\" library became a significant foundation for the underground ML to expand its organization in nor...",
+        "url": "https://en.setopati.com/political/165870",
+        "scraped_at": "2026-01-29T21:20:30.890942"
+    },
+    {
+        "title": "Contact",
+        "content": "",
+        "url": "https://en.setopati.com/special/news",
+        "scraped_at": "2026-01-29T21:20:31.320088"
+    },
+    {
+        "title": "More",
+        "content": "The Meteorological Forecast Division has stated that the country is currently under the partial influence of a western low-pressure system.\nAccording to the division, the high-hilly and mountain regions of the country will be completely cloudy Wednesday afternoon, while the hilly and Tarai areas of the remaining regions will experience cloudy weather. Additionally, there is a possibility of moderate snowfall and rain at some places of the high-hilly and mountain regions of the country.\nThere is ...",
+        "url": "https://en.setopati.com/social/165868",
+        "scraped_at": "2026-01-29T21:20:31.748675"
+    },
+    {
+        "title": "More",
+        "content": "Advocate Yuva Raj Paudel (Safal) has been arrested on Tuesday.\nThe police arrested him on charges of spreading rumors and engaging in verbal abuse via social media. A team from the District Police Range, Kathmandu arrested him on Tuesday, according to SSP Ramesh Thapa.\n\"He was arrested on charges of verbal abuse and spreading rumors. We have extended his remand and moved forward with the investigation,\" he said.\nSafal had leveled allegations targeting the Office of the Attorney General and Attor...",
+        "url": "https://en.setopati.com/political/165865",
+        "scraped_at": "2026-01-29T21:20:32.284975"
+    },
+    {
+        "title": "More",
+        "content": "The upcoming House of Representatives (HoR) election in Chitwan-3 is interesting for two reasons.\nFirst, there is a competition between two high-profile female candidates from two different political parties in this constituency. Many assess that the main competition will be between 49-year-old Renu Dahal of Nepali Communist Party (NCP), who served two terms as mayor of Bharatpur Metropolitan City, and 29-year-old Sobita Gautam of Rastriya Swatantra Party (RSP) who won from Kathmandu-2 in her fi...",
+        "url": "https://en.setopati.com/political/165862",
+        "scraped_at": "2026-01-29T21:20:32.773752"
+    },
+    {
+        "title": "More",
+        "content": "Senior leader of Rastriya Swatantra Party (RSP) Balen Shah reached Nepalgunj, Banke, for the first time on Monday.\nA large crowd of people gathered to welcome him when he landed at Nepalgunj Airport. RSP leaders and cadres, including Khagendra Sunar, who is a House of Representatives candidate from Banke, reached the airport to receive Shah.\nThe police are finding it difficult to manage the escorting due to the crowd. According to Sunar's secretariat, Shah is heading to the Bageshwori Temple in ...",
+        "url": "https://en.setopati.com/political/165858",
+        "scraped_at": "2026-01-29T21:20:33.317887"
+    },
+    {
+        "title": "More",
+        "content": "Balen Shah's first political address in Janakpur, the capital of Madhesh, carries three significant messages.\nOne, for the first time, he publicly declared himself a \"son of Madhesh.\" Second, he did not just express support for federalism for the first time but also advocated for making provincial governments stronger than they currently are and bringing centralized powers from Kathmandu to the provinces. Third, in Janakpur\u2014the land where Ram and Janaki married\u2014he shared a plan to bring in 10 mi...",
+        "url": "https://en.setopati.com/political/165854",
+        "scraped_at": "2026-01-29T21:20:33.805835"
+    }
+]

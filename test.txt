@@ -1,0 +1,9 @@
+[
+    {
+        "title": "Nepal are out of the race for Women\u2019s T20 World Cup but they have high hopes",
+        "tag": "Cricket",
+        "content": "Sita Rana Magar has been with the Nepali women\u2019s cricket team for nearly two decades. She was part of the team when Nepal made their international debut through the ACC Women\u2019s Tournament in Malaysia in July 2007.\nEver since, Magar has played several international tournaments for the country, and she is the only player from the first batch to be playing to date. However, the ICC Women\u2019s T20 World Cup Qualifier is the biggest tournament that Magar, as well as the overall Nepali women\u2019s team, has ever played. The qualifier is also the biggest-ever ICC women\u2019s event that Nepal has hosted.\nNepal\u2019s women\u2019s team, who have not yet received ODI status, are yet to debut in the T20 World Cup. And this was the first time that they made it to the final qualifier of the T20 main event, that too at home.\nThe home side got knocked out of the road to the World Cup after losing to Scotland by 72 runs in their final group-stage match at the TU International Cricket Stadium on Monday.\nThe team, however, has not felt demotivated after being unable to capitalise on the chance at their first Global Qualifier.",
+        "url": "https://kathmandupost.com/cricket/2026/01/27/nepal-are-out-of-the-race-for-women-s-t20-world-cup-but-they-have-high-hopes",
+        "scraped_at": "2026-01-28T07:40:10.049029"
+    }
+]
